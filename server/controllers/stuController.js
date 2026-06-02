@@ -12,7 +12,14 @@ const getStu=async(req,res)=>{
 }
 
 
+const Myedit=async(req,res)=>{
+    const {id}=req.query;
+    const student=await stuModel.findById(id);
+    res.send(student)
+}
+
 module.exports={
     insertStu,
-    getStu
+    getStu,
+    Myedit
 }

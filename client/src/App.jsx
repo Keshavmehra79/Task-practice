@@ -3,6 +3,7 @@ import Layout from "./Layout";
 import Insert from "./Insert";
 import Display from "./Display";
 import Update from "./Update";
+import MyEdit from "./MyEdit";
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
           <Route index element={<Insert/>}/>
           <Route path="/display" element={<Display/>}/>
           <Route path="/update" element={<Update/>}/>
+          <Route path="/myedit/:id" element={<MyEdit/>}/>
           
           </Route>
 
